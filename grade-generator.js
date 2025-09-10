@@ -22,4 +22,4 @@ function gradegenerator(marks) {
 
     console.log(`You've got an ${grade}`);
 }
-gradegenerator(30)
+gradegenerator(30);
