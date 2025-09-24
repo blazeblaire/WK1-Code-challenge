@@ -5,6 +5,7 @@ Contains three javascript files:
 - speed-detector.js
 
 - net-salary-calculator.js
+
 - grade-generator.js
 
 ### Challenge1: Grade Generator
@@ -32,11 +33,13 @@ A program to calculate an individual's Net Salary. It takes a user's basic salar
 
 ## Project Setup
 1. Clone this repository to your local machine
-    git clone [link]
+    git clone [https://github.com/blazeblaire/WK1-Code-challenge]
 2. Navigate to the project directory
     cd project_directory
 3. Use the following command to run a specific javascript file
-    node file_name.js
+    node grade-generator.js
+    node net-salary-calculator.js
+    node speed-detector.js
 
 
 ## Author and License
